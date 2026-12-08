@@ -1,0 +1,308 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #000;
+    color: white;
+    padding: 1rem 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    color: #ff0000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    padding: .5rem 1rem;
+}
+
+.nav-links li a:hover {
+    color: #ff0000;
+}
+
+/* Evita que la barra fija tape el inicio de las secciones al usar enlaces #ancla */
+section[id] {
+    scroll-margin-top: 75px;
+}
+
+.hero {
+    min-height: 100vh;
+    padding-top: 70px;
+    background: linear-gradient(rgba(0,0,0, 0.5), rgba(0,0,0, 0.5)), url('img/inicio.jpg') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color: #ff0000;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.btn:hover {
+    background-color: #cc0000;
+}
+
+.menu-section {
+    padding: 5rem 2rem;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.menu-section h2 {
+    margin-bottom: 3rem;
+}
+
+.menu-categoria {
+    max-width: 1200px;
+    margin: 3rem auto 1.5rem;
+    padding-bottom: .5rem;
+    border-bottom: 2px solid #ff0000;
+    font-size: 1.8rem;
+    text-align: left;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.menu-item {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0, 0.1);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+}
+
+.menu-item h3 {
+    margin: 1rem 0;
+}
+
+.precio {
+    display: block;
+    color: #ff0000;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+
+.reservas-section {
+    padding: 5rem 2rem;
+    background-color: #fff;
+    text-align: center;
+}
+
+.reserva-form {
+    max-width: 600px;
+    margin: 2rem auto;
+    display: grid;
+    gap: 1rem;
+}
+
+.reserva-form input,
+.reserva-form select {
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.contacto-section {
+    padding: 5rem 2rem;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.contacto-info {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.contacto-info i {
+    font-size: 2rem;
+    color: #ff0000;
+    margin-bottom: 1rem;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Tarjetas de categoría (index) y páginas de categoría */
+a.menu-item {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+a.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0, 0.2);
+}
+
+.menu-page {
+    padding-top: 8rem;
+    min-height: 100vh;
+}
+
+.menu-page .btn {
+    margin-top: 3rem;
+}
+
+.contacto-info a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.contacto-info a:hover {
+    color: #ff0000;
+}
+
+/* Estilos para las redes sociales de la cadena en CDMX */
+.redes-cadena {
+    margin-top: 3.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid #ddd;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.redes-cadena h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.redes-links {
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+}
+
+.redes-links a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #333;
+    text-decoration: none;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.redes-links a i {
+    font-size: 2rem;
+    color: #ff0000;
+    margin-bottom: 0.4rem;
+}
+
+.redes-links a:hover {
+    color: #ff0000;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 430px) {
+    header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        padding: 0.6rem 0;
+    }
+
+    header nav {
+        flex-direction: column;
+        padding: 0 0.75rem;
+    }
+
+    .logo h1 {
+        font-size: 1.4rem;
+    }
+
+    .nav-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 0.4rem 0 0;
+        gap: 0.25rem;
+    }
+
+    .nav-links li a {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.85rem;
+    }
+
+    section[id] {
+        scroll-margin-top: 90px;
+    }
+
+    .hero {
+        padding-top: 90px;
+    }
+
+    .menu-page {
+        padding-top: 6.5rem;
+    }
+}

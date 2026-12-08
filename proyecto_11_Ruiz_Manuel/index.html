@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>José Manuel Ruiz Arguelles</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="img/icono.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Ruiz Italia</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reservas">Reservas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Bienvenidos a Ruiz Italia</h2>
+            <p>La mejor experiencia gastronómica italiana</p>
+            <a href="#menu" class="btn">Ver menú</a>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <h2>Nuestro Menú</h2>
+        <div class="menu-grid">
+            <a href="pasta.html" class="menu-item">
+                <img src="img/a1.jpg" alt="Pasta">
+                <h3>Pasta</h3>
+                <p>Pastas frescas y clásicos italianos</p>
+                <span class="precio">Ver pasta</span>
+            </a>
+            <a href="pan.html" class="menu-item">
+                <img src="img/b1.jpg" alt="Pan">
+                <h3>Pan</h3>
+                <p>Panes horneados para compartir</p>
+                <span class="precio">Ver pan</span>
+            </a>
+            <a href="bebidas.html" class="menu-item">
+                <img src="img/c1.jpg" alt="Bebidas">
+                <h3>Bebidas</h3>
+                <p>Café, refrescos y vinos italianos</p>
+                <span class="precio">Ver bebidas</span>
+            </a>
+            <a href="pizzas.html" class="menu-item">
+                <img src="img/d1.jpg" alt="Pizzas">
+                <h3>Pizzas</h3>
+                <p>Masa fina al estilo napolitano</p>
+                <span class="precio">Ver pizzas</span>
+            </a>
+            <a href="postres.html" class="menu-item">
+                <img src="img/e1.jpg" alt="Postres">
+                <h3>Postres</h3>
+                <p>Un final dulce para la mesa</p>
+                <span class="precio">Ver postres</span>
+            </a>
+        </div>
+    </section>
+
+    <section id="reservas" class="reservas-section">
+        <h2>Reserva tu mesa</h2>
+        <form class="reserva-form" action="https://formspree.io/f/xljgwkdd" method="POST">
+            <input type="text" name="nombre" placeholder="Nombre Completo" required>
+            <input type="email" name="email" placeholder="Email">
+            <input type="tel" name="telefono" placeholder="Teléfono" maxlength="10">
+            <input type="date" name="fecha">
+            <input type="time" name="hora">
+            <select name="personas">
+                <option value="">Número de personas</option>
+                <option value="1">1 persona</option>
+                <option value="2">2 personas</option>
+                <option value="3">3 personas</option>
+                <option value="4">4 personas</option>
+            </select>
+            <button type="submit" class="btn">Reservar</button>
+        </form>
+    </section>
+
+    <section id="contacto" class="contacto-section">
+        <h2>Contacto</h2>
+        <div class="contacto-info">
+            <a href="https://www.google.com/maps/place/Italianni's+Puebla+Angel%C3%B3polis/@19.0318392,-98.237389,17z/data=!3m2!4b1!5s0x85cfc0d4b950bd5b:0x41f237591e8129bf!4m6!3m5!1s0x85cfc738673c8b29:0x6691ba86fde4cdb!8m2!3d19.0318342!4d-98.2327756!16s%2Fg%2F1ts1mzpp?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">
+                <i class="fas fa-map-marker-alt"></i>
+                <p>Italianni's Puebla Angelópolis</p>
+            </a>
+            <a href="tel:2441130656">
+                <i class="fas fa-phone"></i>
+                <p>244 113 06 56</p>
+            </a>
+            <a href="mailto:manuel.omnis@gmail.com">
+                <i class="fas fa-envelope"></i>
+                <p>manuel.omnis@gmail.com</p>
+            </a>
+        </div>
+
+        <!-- NUEVA SECCIÓN: Redes Sociales de Italianni's (CDMX / México) -->
+        <div class="redes-cadena">
+            <h3>Síguenos en nuestras sucursales CDMX (Italianni's)</h3>
+            <div class="redes-links">
+                <a href="https://www.facebook.com/ItaliannisMexico" target="_blank" rel="noopener" aria-label="Facebook Italianni's">
+                    <i class="fab fa-facebook"></i>
+                    <span>Facebook</span>
+                </a>
+                <a href="https://www.instagram.com/Italiannismexico" target="_blank" rel="noopener" aria-label="Instagram Italianni's">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="https://www.tiktok.com/@italiannismexico" target="_blank" rel="noopener" aria-label="TikTok Italianni's">
+                    <i class="fab fa-tiktok"></i>
+                    <span>TikTok</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; Ruiz Italia. Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
